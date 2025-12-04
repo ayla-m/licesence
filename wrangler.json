@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "licesence",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "16a2dcd6-0342-44f2-a790-803c2977cb1c",
+			"database_name": "db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
